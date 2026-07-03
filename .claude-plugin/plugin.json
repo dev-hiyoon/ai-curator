@@ -1,0 +1,9 @@
+{
+  "name": "ai-curator",
+  "version": "0.1.0",
+  "description": "Curated personal Claude Code toolkit — AI delegation, doc pipelines, study mode, and review helpers. Every asset is verified (trigger + A/B evals) before it lands here.",
+  "author": {
+    "name": "dev-hiyoon",
+    "email": "dev.hiyoon@gmail.com"
+  }
+}

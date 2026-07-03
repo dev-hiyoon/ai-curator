@@ -1,0 +1,19 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "ai-curator",
+  "description": "dev-hiyoon's personal Claude Code plugin marketplace",
+  "owner": {
+    "name": "dev-hiyoon"
+  },
+  "plugins": [
+    {
+      "name": "ai-curator",
+      "description": "Curated personal Claude Code toolkit — AI delegation, doc pipelines, study mode, and review helpers.",
+      "author": {
+        "name": "dev-hiyoon"
+      },
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

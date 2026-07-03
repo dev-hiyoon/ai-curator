@@ -1,0 +1,9 @@
+# incubator: assets under verification, not yet publishable
+_incubator/
+
+# local-only: personal instructions and sanitize patterns (must never be published)
+CLAUDE.local.md
+.sanitize-patterns.local
+
+.DS_Store
+*.log

@@ -1,0 +1,33 @@
+---
+name: {skill-name}
+description: Use when {the situation that should trigger this skill}. Triggers on "{phrase 1}", "{phrase 2}". Does NOT apply to {near-miss situations that should stay off}.
+---
+
+# {Skill Name}
+
+## Overview
+
+{One paragraph: what this skill does and the outcome it produces.}
+
+## Prerequisites
+
+{External CLIs/config this skill needs, and what to do if missing. Delete if none.}
+
+## Steps
+
+1. {step}
+2. {step}
+
+## Output
+
+{What the user gets at the end — file, message format, side effects.}
+
+<!--
+Before committing this skill, run the verification checklist:
+1. Flow understood — can you summarize it in one paragraph?
+2. Discoverability — 3 real trigger phrases fire it in a fresh session
+3. Precision — 2 near-miss prompts do NOT fire it (record in evals/trigger_evals.json)
+4. Functional test — one full scenario end to end
+5. A/B — with-skill vs without on the same request; note the delta
+6. Sanitize — scripts/sanitize-check.sh passes
+-->
