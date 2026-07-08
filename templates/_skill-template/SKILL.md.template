@@ -26,7 +26,8 @@ description: Use when {the situation that should trigger this skill}. Triggers o
 Before committing this skill, run the verification checklist:
 1. Flow understood — can you summarize it in one paragraph?
 2. Discoverability — 3 real trigger phrases fire it in a fresh session
-3. Precision — 2 near-miss prompts do NOT fire it (record in evals/trigger_evals.json)
+3. Precision — 2 near-miss prompts do NOT fire it
+   (record both in evals/trigger_evals.json — a fill-in sample ships alongside this template)
 4. Functional test — one full scenario end to end
 5. A/B — with-skill vs without on the same request; note the delta
 6. Sanitize — scripts/sanitize-check.sh passes

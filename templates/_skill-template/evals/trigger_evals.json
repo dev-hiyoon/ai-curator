@@ -1,0 +1,34 @@
+{
+  "_about": "Trigger evals for one skill. Copy this file to skills/<name>/evals/trigger_evals.json and fill it in. Run each prompt in a FRESH session (no prior context) and record whether the skill fired. Goal: every should_fire entry triggers, every should_not_fire entry stays off. JSON has no comments — use the 'note' field to explain intent.",
+  "skill": "{skill-name}",
+  "updated": "YYYY-MM-DD",
+  "should_fire": [
+    {
+      "prompt": "{a real user phrasing that must trigger this skill}",
+      "note": "{canonical trigger — the primary way you ask for this}",
+      "fires": true
+    },
+    {
+      "prompt": "{a differently-worded request for the same outcome}",
+      "note": "{paraphrase — proves the description isn't overfit to one phrasing}",
+      "fires": true
+    },
+    {
+      "prompt": "{an indirect / goal-stated request that implies this skill}",
+      "note": "{intent-based trigger — user names the outcome, not the skill}",
+      "fires": true
+    }
+  ],
+  "should_not_fire": [
+    {
+      "prompt": "{a near-miss that sounds similar but should NOT trigger}",
+      "note": "{why it's out of scope, and what should handle it instead}",
+      "fires": false
+    },
+    {
+      "prompt": "{an adjacent task that overlaps in vocabulary only}",
+      "note": "{shares keywords but wrong intent — guards against false positives}",
+      "fires": false
+    }
+  ]
+}

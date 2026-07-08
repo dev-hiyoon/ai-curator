@@ -5,5 +5,16 @@
   "author": {
     "name": "dev-hiyoon",
     "email": "dev.hiyoon@gmail.com"
-  }
+  },
+  "homepage": "https://github.com/dev-hiyoon/ai-curator",
+  "repository": "https://github.com/dev-hiyoon/ai-curator",
+  "license": "MIT",
+  "keywords": [
+    "ai",
+    "delegation",
+    "documentation",
+    "review",
+    "productivity",
+    "workflow"
+  ]
 }

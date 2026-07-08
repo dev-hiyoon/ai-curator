@@ -1,5 +1,4 @@
 {
-  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "ai-curator",
   "description": "dev-hiyoon's personal Claude Code plugin marketplace",
   "owner": {

@@ -4,6 +4,7 @@ _incubator/
 # local-only: personal instructions and sanitize patterns (must never be published)
 CLAUDE.local.md
 .sanitize-patterns.local
+.claude/settings.local.json
 
 .DS_Store
 *.log
